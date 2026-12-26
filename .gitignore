@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+logs/*.csv
+
+.venv-build/
+outputs/release/
+outputs/*.zip
+work/pyinstaller/
+build/
+dist/
+
